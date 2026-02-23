@@ -1,0 +1,3 @@
+[     545ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://polyfill.io/v3/polyfill.min.js?features=es6:0
+[     983ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://jcphysica5.github.io/llm-langchain-apps/assets/favicon.ico:0
+[    1001ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://api.github.com/repos/jcphysica5/llm-langchain-apps/releases/latest:0

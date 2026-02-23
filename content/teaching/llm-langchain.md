@@ -21,5 +21,5 @@ Course material for **Desarrollo de Aplicaciones con LLM y LangChain**, a gradua
 
 ## Resources
 
-- [Course Site](https://jcphysica5.github.io/llm-langchain-apps/) — Full course material built with MkDocs.
-- [GitHub Repository](https://github.com/jcphysica5/llm-langchain-apps) — Source code and notebooks.
+- [Course Site](https://jcamilomacias.github.io/-llm-langchain_APPS/) — Full course material built with MkDocs.
+- [GitHub Repository](https://github.com/jcamilomacias/-llm-langchain_APPSs) — Source code and notebooks.
